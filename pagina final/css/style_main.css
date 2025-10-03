@@ -1,0 +1,158 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #d1d1d1;
+}
+
+header {
+    background-color: #7A1C2E;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: sticky;
+    top: 0;
+    z-index: 1900;
+    width: 100%;
+}
+
+header>img {
+    width: 25%;
+}
+
+nav ul {
+    width: 110%;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+footer {
+    background-color: #2e2e2e;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+}
+
+footer>img {
+    width: 55%;
+    margin: 2% 10%;
+}
+
+footer>p {
+    text-align: center;
+    grid-column: 2;
+    color: white;
+}
+
+a>img {
+    width: 5%;
+    margin-right: 1%;
+}
+
+.div-header {
+    display: flex;
+    align-items: center;
+}
+
+.a-herder:hover {
+    border-bottom: solid #CBA135;
+    transition: ease 0.3s;
+}
+
+.input-header-boton {
+    border-style: none;
+    border-radius: 5px;
+}
+
+.footer-ul>li>a {
+    margin-bottom: 1%;
+}
+
+.footer-section-redes {
+    text-align: center;
+}
+
+.footer-section-redes>ul,
+.footer-section-informacion>ul {
+    display: flex;
+    flex-direction: column;
+    padding: 3%;
+    color: white
+}
+
+.footer-section-informacion {
+    text-align: center;
+}
+
+.footer-a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-section-informacion>h1,
+.footer-section-redes>h1 {
+    color: #daad3c;
+}
+
+.banner-contenedor {
+    background-image: url(/img/imgPrincipales/bannerdefinitivo01.png);
+    width: 100%;
+}
+
+.bannerPrincipal {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background-size: cover;
+    /* Hace que ocupe todo el espacio */
+    display: block;
+    /* Elimina espacios en blanco */
+}
+
+.usuario {
+    font-size: 25px;
+}
+
+.usuario:hover {
+    border-bottom: none;
+    box-shadow: 0px 0px 15px 1px #561420;
+    border-radius: 15px;
+}
+
+@media (max-width: 750px) {
+
+    header {
+        display: flex;
+        flex-direction: column;
+    }
+
+    nav {
+        width: 70%;
+    }
+
+    nav>ul {
+        padding: 0;
+    }
+
+    nav>ul>li {
+        margin: 1% 1% 1% 1%;
+    }
+
+    footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}

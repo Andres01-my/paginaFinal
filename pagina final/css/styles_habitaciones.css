@@ -1,0 +1,138 @@
+article {
+    background-image: url(/img/imghabitaciones/suite.png);
+    background-position: left;
+    background-size: cover;
+    margin-right: 10%;
+    margin-left: 10%;
+}
+
+article:hover {
+    box-shadow: 0px 0px 25px 10px rgba(255, 255, 255, 0.247);
+}
+
+article>p {
+    padding: 15% 3% 15% 50%;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.144);
+    font-weight: bold;
+    margin-left: 10%;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(36, 36, 36);
+    margin: 2% 25%;
+    color: white;
+    border-radius: 15px;
+    width: 50%;
+    border-bottom: 50%;
+}
+
+form>div {
+    display: flex;
+    justify-content: space-between;
+    width: 45%;
+    margin-top: 3%;
+}
+
+select {
+    width: 50%;
+    border-style: none;
+}
+
+.contenedor-total {
+    background-color: #414141;
+    margin: 1% 5% 1%;
+    text-align: center;
+    padding-bottom: 1%;
+}
+
+
+
+.contenedor-total>h1 {
+    padding-top: 1%;
+    font-style: oblique;
+    color: #CBA135;
+    text-shadow: 1px 1px 1px black;
+}
+
+.medio-de-pago {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.medio-de-pago-opciones {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 2%;
+}
+
+.img-medios {
+    width: 25%;
+}
+
+.boton-pago {
+    margin-top: 2%;
+    margin-bottom: 2%;
+    width: 20%;
+    background-color: #CBA135;
+    border-radius: 5px;
+}
+
+.article2 {
+    background-image: url(/img/imghabitaciones/suiteMedium.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.article2:hover {
+    box-shadow: 0px 0px 25px 10px rgba(68, 16, 224, 0.247);
+}
+
+
+.art3 {
+    background-image: url(/img/imghabitaciones/suitesencillo.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.art3:hover {
+    box-shadow: 0px 0px 25px 10px rgba(178, 0, 0, 0.247);
+}
+
+.art4 {
+    background-image: url(/img/imghabitaciones/suiteSoho.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.art5 {
+    background-image: url(/img/imghabitaciones/suitetematicared.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.art5:hover {
+    box-shadow: 0px 0px 25px 10px rgba(178, 0, 0, 0.247);
+}
+
+@media (max-width: 750px) {
+
+    .p{
+        margin: 0;
+        padding: 30% 20%;
+    }
+
+    form{
+        width: 90%;
+        margin: 5%;
+    }
+
+    form>div{
+        width: 80%;
+    }
+}
